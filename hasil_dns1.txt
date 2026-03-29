@@ -1,0 +1,19 @@
+HASIL DNS SCAN 
+Domain: sman1waru.sch.id 
+Tanggal: 05/03/2026 23:00:02,65 
+============================================ 
+ 
+[SUBDOMAIN: chat.sman1waru.sch.id] 
+*** connectivity-check.warp-svc can't find chat.sman1waru.sch.id: Non-existent domain
+Server:  connectivity-check.warp-svc
+Address:  127.0.2.2
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: livechat.sman1waru.sch.id] 
+*** connectivity-check.warp-svc can't find livechat.sman1waru.sch.id: Non-existent domain
+Server:  connectivity-check.warp-svc
+Address:  127.0.2.2
+
+ 

@@ -1,0 +1,2091 @@
+HASIL DNS SCAN 
+Domain: sman1waru.sch.id 
+Tanggal: 28/02/2026 11:50:26,01 
+============================================ 
+ 
+[SUBDOMAIN: www.sman1waru.sch.id] 
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::1
+
+Name:    sman1waru.sch.id
+Address:  13.215.119.162
+Aliases:  www.sman1waru.sch.id
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mail.sman1waru.sch.id] 
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::1
+
+Name:    sman1waru.sch.id
+Address:  13.215.119.162
+Aliases:  mail.sman1waru.sch.id
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: blog.sman1waru.sch.id] 
+*** UnKnown can't find blog.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: admin.sman1waru.sch.id] 
+*** UnKnown can't find admin.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: api.sman1waru.sch.id] 
+*** UnKnown can't find api.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dev.sman1waru.sch.id] 
+*** UnKnown can't find dev.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: test.sman1waru.sch.id] 
+*** UnKnown can't find test.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: staging.sman1waru.sch.id] 
+*** UnKnown can't find staging.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vpn.sman1waru.sch.id] 
+*** UnKnown can't find vpn.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ftp.sman1waru.sch.id] 
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::1
+
+Name:    sman1waru.sch.id
+Address:  13.215.119.162
+Aliases:  ftp.sman1waru.sch.id
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mysql.sman1waru.sch.id] 
+*** UnKnown can't find mysql.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: db.sman1waru.sch.id] 
+*** UnKnown can't find db.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: backup.sman1waru.sch.id] 
+*** UnKnown can't find backup.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: internal.sman1waru.sch.id] 
+*** UnKnown can't find internal.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: private.sman1waru.sch.id] 
+*** UnKnown can't find private.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: accounts.sman1waru.sch.id] 
+*** UnKnown can't find accounts.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: support.sman1waru.sch.id] 
+*** UnKnown can't find support.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: help.sman1waru.sch.id] 
+*** UnKnown can't find help.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: shop.sman1waru.sch.id] 
+*** UnKnown can't find shop.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: docs.sman1waru.sch.id] 
+*** UnKnown can't find docs.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: calendar.sman1waru.sch.id] 
+*** UnKnown can't find calendar.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: drive.sman1waru.sch.id] 
+*** UnKnown can't find drive.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: photos.sman1waru.sch.id] 
+*** UnKnown can't find photos.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: maps.sman1waru.sch.id] 
+*** UnKnown can't find maps.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: news.sman1waru.sch.id] 
+*** UnKnown can't find news.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: finance.sman1waru.sch.id] 
+*** UnKnown can't find finance.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ads.sman1waru.sch.id] 
+*** UnKnown can't find ads.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: analytics.sman1waru.sch.id] 
+*** UnKnown can't find analytics.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cloud.sman1waru.sch.id] 
+*** UnKnown can't find cloud.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: code.sman1waru.sch.id] 
+*** UnKnown can't find code.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: developers.sman1waru.sch.id] 
+*** UnKnown can't find developers.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: enterprise.sman1waru.sch.id] 
+*** UnKnown can't find enterprise.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: identity.sman1waru.sch.id] 
+*** UnKnown can't find identity.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: labs.sman1waru.sch.id] 
+*** UnKnown can't find labs.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mobile.sman1waru.sch.id] 
+*** UnKnown can't find mobile.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: partners.sman1waru.sch.id] 
+*** UnKnown can't find partners.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: payments.sman1waru.sch.id] 
+*** UnKnown can't find payments.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: play.sman1waru.sch.id] 
+*** UnKnown can't find play.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: plus.sman1waru.sch.id] 
+*** UnKnown can't find plus.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: search.sman1waru.sch.id] 
+*** UnKnown can't find search.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: security.sman1waru.sch.id] 
+*** UnKnown can't find security.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: services.sman1waru.sch.id] 
+*** UnKnown can't find services.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: store.sman1waru.sch.id] 
+*** UnKnown can't find store.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: support.sman1waru.sch.id] 
+*** UnKnown can't find support.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sync.sman1waru.sch.id] 
+*** UnKnown can't find sync.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: talk.sman1waru.sch.id] 
+*** UnKnown can't find talk.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: tools.sman1waru.sch.id] 
+*** UnKnown can't find tools.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: translate.sman1waru.sch.id] 
+*** UnKnown can't find translate.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: video.sman1waru.sch.id] 
+*** UnKnown can't find video.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: wallet.sman1waru.sch.id] 
+*** UnKnown can't find wallet.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: weather.sman1waru.sch.id] 
+*** UnKnown can't find weather.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: web.sman1waru.sch.id] 
+*** UnKnown can't find web.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: home.sman1waru.sch.id] 
+*** UnKnown can't find home.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: start.sman1waru.sch.id] 
+*** UnKnown can't find start.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: main.sman1waru.sch.id] 
+*** UnKnown can't find main.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: portal.sman1waru.sch.id] 
+*** UnKnown can't find portal.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: gateway.sman1waru.sch.id] 
+*** UnKnown can't find gateway.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dashboard.sman1waru.sch.id] 
+*** UnKnown can't find dashboard.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: panel.sman1waru.sch.id] 
+*** UnKnown can't find panel.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: control.sman1waru.sch.id] 
+*** UnKnown can't find control.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: manager.sman1waru.sch.id] 
+*** UnKnown can't find manager.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: management.sman1waru.sch.id] 
+*** UnKnown can't find management.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: console.sman1waru.sch.id] 
+*** UnKnown can't find console.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: client.sman1waru.sch.id] 
+*** UnKnown can't find client.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: customers.sman1waru.sch.id] 
+*** UnKnown can't find customers.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: users.sman1waru.sch.id] 
+*** UnKnown can't find users.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: members.sman1waru.sch.id] 
+*** UnKnown can't find members.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: login.sman1waru.sch.id] 
+*** UnKnown can't find login.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: signin.sman1waru.sch.id] 
+*** UnKnown can't find signin.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: auth.sman1waru.sch.id] 
+*** UnKnown can't find auth.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: authentication.sman1waru.sch.id] 
+*** UnKnown can't find authentication.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: oauth.sman1waru.sch.id] 
+*** UnKnown can't find oauth.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sso.sman1waru.sch.id] 
+*** UnKnown can't find sso.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: secure.sman1waru.sch.id] 
+*** UnKnown can't find secure.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ssl.sman1waru.sch.id] 
+*** UnKnown can't find ssl.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: https.sman1waru.sch.id] 
+*** UnKnown can't find https.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ns1.sman1waru.sch.id] 
+*** UnKnown can't find ns1.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ns2.sman1waru.sch.id] 
+*** UnKnown can't find ns2.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ns3.sman1waru.sch.id] 
+*** UnKnown can't find ns3.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dns.sman1waru.sch.id] 
+*** UnKnown can't find dns.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dns1.sman1waru.sch.id] 
+*** UnKnown can't find dns1.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dns2.sman1waru.sch.id] 
+*** UnKnown can't find dns2.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mx.sman1waru.sch.id] 
+*** UnKnown can't find mx.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mx1.sman1waru.sch.id] 
+*** UnKnown can't find mx1.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mx2.sman1waru.sch.id] 
+*** UnKnown can't find mx2.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: smtp.sman1waru.sch.id] 
+*** UnKnown can't find smtp.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: pop.sman1waru.sch.id] 
+*** UnKnown can't find pop.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: pop3.sman1waru.sch.id] 
+*** UnKnown can't find pop3.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: imap.sman1waru.sch.id] 
+*** UnKnown can't find imap.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: webmail.sman1waru.sch.id] 
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::1
+
+Name:    webmail.sman1waru.sch.id
+Address:  13.215.119.162
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: roundcube.sman1waru.sch.id] 
+*** UnKnown can't find roundcube.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: squirrelmail.sman1waru.sch.id] 
+*** UnKnown can't find squirrelmail.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: horde.sman1waru.sch.id] 
+*** UnKnown can't find horde.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: exim.sman1waru.sch.id] 
+*** UnKnown can't find exim.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: postfix.sman1waru.sch.id] 
+*** UnKnown can't find postfix.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sendmail.sman1waru.sch.id] 
+*** UnKnown can't find sendmail.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sftp.sman1waru.sch.id] 
+*** UnKnown can't find sftp.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ftps.sman1waru.sch.id] 
+*** UnKnown can't find ftps.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ftpes.sman1waru.sch.id] 
+*** UnKnown can't find ftpes.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ssh.sman1waru.sch.id] 
+*** UnKnown can't find ssh.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ssh2.sman1waru.sch.id] 
+*** UnKnown can't find ssh2.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sshd.sman1waru.sch.id] 
+*** UnKnown can't find sshd.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: telnet.sman1waru.sch.id] 
+*** UnKnown can't find telnet.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: rdp.sman1waru.sch.id] 
+*** UnKnown can't find rdp.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: remote.sman1waru.sch.id] 
+*** UnKnown can't find remote.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vnc.sman1waru.sch.id] 
+*** UnKnown can't find vnc.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: x11.sman1waru.sch.id] 
+*** UnKnown can't find x11.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ldap.sman1waru.sch.id] 
+*** UnKnown can't find ldap.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ldaps.sman1waru.sch.id] 
+*** UnKnown can't find ldaps.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: radius.sman1waru.sch.id] 
+*** UnKnown can't find radius.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dhcp.sman1waru.sch.id] 
+*** UnKnown can't find dhcp.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ntp.sman1waru.sch.id] 
+*** UnKnown can't find ntp.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: time.sman1waru.sch.id] 
+*** UnKnown can't find time.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: proxy.sman1waru.sch.id] 
+*** UnKnown can't find proxy.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: squid.sman1waru.sch.id] 
+*** UnKnown can't find squid.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: tor.sman1waru.sch.id] 
+*** UnKnown can't find tor.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: socks.sman1waru.sch.id] 
+*** UnKnown can't find socks.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cdn.sman1waru.sch.id] 
+*** UnKnown can't find cdn.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: static.sman1waru.sch.id] 
+*** UnKnown can't find static.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: assets.sman1waru.sch.id] 
+*** UnKnown can't find assets.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: media.sman1waru.sch.id] 
+*** UnKnown can't find media.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: images.sman1waru.sch.id] 
+*** UnKnown can't find images.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: img.sman1waru.sch.id] 
+*** UnKnown can't find img.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: css.sman1waru.sch.id] 
+*** Request to UnKnown timed-out
+Server:  UnKnown
+Address:  fe80::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: js.sman1waru.sch.id] 
+*** UnKnown can't find js.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: download.sman1waru.sch.id] 
+*** UnKnown can't find download.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: database.sman1waru.sch.id] 
+*** UnKnown can't find database.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mongodb.sman1waru.sch.id] 
+*** UnKnown can't find mongodb.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: redis.sman1waru.sch.id] 
+*** UnKnown can't find redis.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: elastic.sman1waru.sch.id] 
+*** UnKnown can't find elastic.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: elasticsearch.sman1waru.sch.id] 
+*** UnKnown can't find elasticsearch.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cassandra.sman1waru.sch.id] 
+*** UnKnown can't find cassandra.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: couchdb.sman1waru.sch.id] 
+*** UnKnown can't find couchdb.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mariadb.sman1waru.sch.id] 
+*** UnKnown can't find mariadb.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: postgres.sman1waru.sch.id] 
+*** UnKnown can't find postgres.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: postgresql.sman1waru.sch.id] 
+*** UnKnown can't find postgresql.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: oracle.sman1waru.sch.id] 
+*** UnKnown can't find oracle.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mssql.sman1waru.sch.id] 
+*** UnKnown can't find mssql.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sqlserver.sman1waru.sch.id] 
+*** UnKnown can't find sqlserver.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sql.sman1waru.sch.id] 
+*** UnKnown can't find sql.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: db1.sman1waru.sch.id] 
+*** UnKnown can't find db1.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: db2.sman1waru.sch.id] 
+*** UnKnown can't find db2.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dbmaster.sman1waru.sch.id] 
+*** UnKnown can't find dbmaster.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: dbslave.sman1waru.sch.id] 
+*** UnKnown can't find dbslave.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: storage.sman1waru.sch.id] 
+*** UnKnown can't find storage.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: files.sman1waru.sch.id] 
+*** UnKnown can't find files.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: file.sman1waru.sch.id] 
+*** UnKnown can't find file.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: share.sman1waru.sch.id] 
+*** UnKnown can't find share.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: nas.sman1waru.sch.id] 
+*** UnKnown can't find nas.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: san.sman1waru.sch.id] 
+*** UnKnown can't find san.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: backup.sman1waru.sch.id] 
+*** UnKnown can't find backup.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: aws.sman1waru.sch.id] 
+*** UnKnown can't find aws.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: azure.sman1waru.sch.id] 
+*** UnKnown can't find azure.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: gcp.sman1waru.sch.id] 
+*** UnKnown can't find gcp.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: googlecloud.sman1waru.sch.id] 
+*** UnKnown can't find googlecloud.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: digitalocean.sman1waru.sch.id] 
+*** UnKnown can't find digitalocean.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: linode.sman1waru.sch.id] 
+*** UnKnown can't find linode.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vultr.sman1waru.sch.id] 
+*** UnKnown can't find vultr.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: heroku.sman1waru.sch.id] 
+*** UnKnown can't find heroku.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: openshift.sman1waru.sch.id] 
+*** UnKnown can't find openshift.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: kubernetes.sman1waru.sch.id] 
+*** UnKnown can't find kubernetes.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: k8s.sman1waru.sch.id] 
+*** UnKnown can't find k8s.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: docker.sman1waru.sch.id] 
+*** UnKnown can't find docker.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: container.sman1waru.sch.id] 
+*** UnKnown can't find container.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vm.sman1waru.sch.id] 
+*** UnKnown can't find vm.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vps.sman1waru.sch.id] 
+*** UnKnown can't find vps.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: hyperv.sman1waru.sch.id] 
+*** UnKnown can't find hyperv.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: esxi.sman1waru.sch.id] 
+*** UnKnown can't find esxi.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vcenter.sman1waru.sch.id] 
+*** UnKnown can't find vcenter.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: xen.sman1waru.sch.id] 
+*** UnKnown can't find xen.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: kvm.sman1waru.sch.id] 
+*** UnKnown can't find kvm.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: proxmox.sman1waru.sch.id] 
+*** UnKnown can't find proxmox.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ovirt.sman1waru.sch.id] 
+*** UnKnown can't find ovirt.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: virtualbox.sman1waru.sch.id] 
+*** UnKnown can't find virtualbox.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vmware.sman1waru.sch.id] 
+*** UnKnown can't find vmware.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cluster.sman1waru.sch.id] 
+*** UnKnown can't find cluster.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: monitor.sman1waru.sch.id] 
+*** UnKnown can't find monitor.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: monitoring.sman1waru.sch.id] 
+*** UnKnown can't find monitoring.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: grafana.sman1waru.sch.id] 
+*** UnKnown can't find grafana.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: prometheus.sman1waru.sch.id] 
+*** UnKnown can't find prometheus.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: nagios.sman1waru.sch.id] 
+*** UnKnown can't find nagios.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: zabbix.sman1waru.sch.id] 
+*** UnKnown can't find zabbix.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cacti.sman1waru.sch.id] 
+*** UnKnown can't find cacti.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: kibana.sman1waru.sch.id] 
+*** UnKnown can't find kibana.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: splunk.sman1waru.sch.id] 
+*** UnKnown can't find splunk.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: log.sman1waru.sch.id] 
+*** UnKnown can't find log.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: logs.sman1waru.sch.id] 
+*** UnKnown can't find logs.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: logging.sman1waru.sch.id] 
+*** UnKnown can't find logging.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: stats.sman1waru.sch.id] 
+*** UnKnown can't find stats.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: statistics.sman1waru.sch.id] 
+*** UnKnown can't find statistics.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: metrics.sman1waru.sch.id] 
+*** UnKnown can't find metrics.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: jenkins.sman1waru.sch.id] 
+*** UnKnown can't find jenkins.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: gitlab.sman1waru.sch.id] 
+*** UnKnown can't find gitlab.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: github.sman1waru.sch.id] 
+*** UnKnown can't find github.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: bitbucket.sman1waru.sch.id] 
+*** UnKnown can't find bitbucket.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: git.sman1waru.sch.id] 
+*** UnKnown can't find git.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: gitea.sman1waru.sch.id] 
+*** UnKnown can't find gitea.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: svn.sman1waru.sch.id] 
+*** UnKnown can't find svn.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: jira.sman1waru.sch.id] 
+*** UnKnown can't find jira.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: confluence.sman1waru.sch.id] 
+*** UnKnown can't find confluence.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sonar.sman1waru.sch.id] 
+*** UnKnown can't find sonar.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sonarqube.sman1waru.sch.id] 
+*** UnKnown can't find sonarqube.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: nexus.sman1waru.sch.id] 
+*** UnKnown can't find nexus.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: artifactory.sman1waru.sch.id] 
+*** UnKnown can't find artifactory.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ci.sman1waru.sch.id] 
+*** UnKnown can't find ci.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cd.sman1waru.sch.id] 
+*** UnKnown can't find cd.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: build.sman1waru.sch.id] 
+*** UnKnown can't find build.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: deploy.sman1waru.sch.id] 
+*** UnKnown can't find deploy.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: release.sman1waru.sch.id] 
+*** UnKnown can't find release.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: beta.sman1waru.sch.id] 
+*** UnKnown can't find beta.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: alpha.sman1waru.sch.id] 
+*** UnKnown can't find alpha.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: graphql.sman1waru.sch.id] 
+*** UnKnown can't find graphql.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: rest.sman1waru.sch.id] 
+*** UnKnown can't find rest.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: soap.sman1waru.sch.id] 
+*** UnKnown can't find soap.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: xmlrpc.sman1waru.sch.id] 
+*** UnKnown can't find xmlrpc.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: json.sman1waru.sch.id] 
+*** UnKnown can't find json.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+DNS request timed out.
+    timeout was 2 seconds.
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: webhook.sman1waru.sch.id] 
+*** UnKnown can't find webhook.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: hook.sman1waru.sch.id] 
+*** UnKnown can't find hook.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: callback.sman1waru.sch.id] 
+*** UnKnown can't find callback.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: integration.sman1waru.sch.id] 
+*** UnKnown can't find integration.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: middleware.sman1waru.sch.id] 
+*** UnKnown can't find middleware.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: broker.sman1waru.sch.id] 
+*** UnKnown can't find broker.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: queue.sman1waru.sch.id] 
+*** UnKnown can't find queue.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: rabbitmq.sman1waru.sch.id] 
+*** UnKnown can't find rabbitmq.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: kafka.sman1waru.sch.id] 
+*** UnKnown can't find kafka.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: mqtt.sman1waru.sch.id] 
+*** UnKnown can't find mqtt.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: waf.sman1waru.sch.id] 
+*** UnKnown can't find waf.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: firewall.sman1waru.sch.id] 
+*** UnKnown can't find firewall.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ids.sman1waru.sch.id] 
+*** UnKnown can't find ids.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: ips.sman1waru.sch.id] 
+*** UnKnown can't find ips.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: siem.sman1waru.sch.id] 
+*** UnKnown can't find siem.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: honeypot.sman1waru.sch.id] 
+*** UnKnown can't find honeypot.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: honeypot1.sman1waru.sch.id] 
+*** UnKnown can't find honeypot1.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: pfsense.sman1waru.sch.id] 
+*** UnKnown can't find pfsense.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: opnsense.sman1waru.sch.id] 
+*** UnKnown can't find opnsense.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: fortinet.sman1waru.sch.id] 
+*** UnKnown can't find fortinet.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: paloalto.sman1waru.sch.id] 
+*** UnKnown can't find paloalto.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cisco.sman1waru.sch.id] 
+*** UnKnown can't find cisco.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: juniper.sman1waru.sch.id] 
+*** UnKnown can't find juniper.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: checkpoint.sman1waru.sch.id] 
+*** UnKnown can't find checkpoint.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: security.sman1waru.sch.id] 
+*** UnKnown can't find security.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: sysadmin.sman1waru.sch.id] 
+*** UnKnown can't find sysadmin.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: system.sman1waru.sch.id] 
+*** UnKnown can't find system.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: server.sman1waru.sch.id] 
+*** UnKnown can't find server.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: servers.sman1waru.sch.id] 
+*** UnKnown can't find servers.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: host.sman1waru.sch.id] 
+*** UnKnown can't find host.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: hosting.sman1waru.sch.id] 
+*** UnKnown can't find hosting.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: webhost.sman1waru.sch.id] 
+*** UnKnown can't find webhost.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: reseller.sman1waru.sch.id] 
+*** UnKnown can't find reseller.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: whm.sman1waru.sch.id] 
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::1
+
+Name:    whm.sman1waru.sch.id
+Address:  13.215.119.162
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: cpanel.sman1waru.sch.id] 
+Non-authoritative answer:
+Server:  UnKnown
+Address:  fe80::1
+
+Name:    cpanel.sman1waru.sch.id
+Address:  13.215.119.162
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: plesk.sman1waru.sch.id] 
+*** UnKnown can't find plesk.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: vesta.sman1waru.sch.id] 
+*** UnKnown can't find vesta.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: webmin.sman1waru.sch.id] 
+*** UnKnown can't find webmin.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: virtualmin.sman1waru.sch.id] 
+*** UnKnown can't find virtualmin.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+[SUBDOMAIN: directadmin.sman1waru.sch.id] 
+*** UnKnown can't find directadmin.sman1waru.sch.id: Non-existent domain
+Server:  UnKnown
+Address:  fe80::1
+
+ 
+-------------------------------------------- 
+ 
+============================================ 
+Selesai: 28/02/2026 12:03:18,54 
+Total subdomain dicek: 256 
+Subdomain ditemukan: 256 
+============================================ 
